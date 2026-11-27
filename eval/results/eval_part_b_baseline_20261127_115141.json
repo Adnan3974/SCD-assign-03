@@ -1,0 +1,467 @@
+{
+  "label": "part_b_baseline",
+  "timestamp": "2026-11-27T11:51:41.832832+00:00",
+  "dataset_path": "eval/golden.jsonl",
+  "collection_name": "scd_course_docs",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "generator_model": "mock-gemini",
+  "config": {
+    "top_k": 5,
+    "chunk_size": 500,
+    "min_similarity": 0.4,
+    "reranker_enabled": true,
+    "prompt_template_version": "v1"
+  },
+  "summary_table": {
+    "paraphrase_gap": 0.3674,
+    "embedding_ms_per_chunk": 7.634,
+    "determinism_max_abs_diff": 0.0,
+    "recall_at_3": 0.9048,
+    "recall_at_5": 0.9524,
+    "mrr": 0.7397,
+    "ndcg_at_5": 0.7823,
+    "noisy_recall_at_5": 0.9048,
+    "faithfulness": 0.9213,
+    "abstention_correctness": 1.0,
+    "citation_validity": 1.0,
+    "latency_p50_ms": 31.17,
+    "latency_p95_ms": 40.58
+  },
+  "module_level": {
+    "paraphrase_pairs_count": 15,
+    "unrelated_pairs_count": 15,
+    "paraphrase_mean_cosine": 0.3876,
+    "unrelated_mean_cosine": 0.0202,
+    "similarity_gap": 0.3674,
+    "embedding_ms_per_chunk": 7.634,
+    "determinism_max_abs_diff": 0.0
+  },
+  "component_level": {
+    "answerable_count": 21,
+    "clean": {
+      "recall_at_3": 0.9048,
+      "recall_at_5": 0.9524,
+      "mrr": 0.7397,
+      "ndcg_at_5": 0.7823,
+      "p95_retrieval_ms": 22.18
+    },
+    "noise_typo_test": {
+      "recall_at_3": 0.8571,
+      "recall_at_5": 0.9048,
+      "mrr": 0.7183,
+      "ndcg_at_5": 0.745,
+      "p95_retrieval_ms": 20.56
+    },
+    "noise_delta": {
+      "recall_at_3": -0.0477,
+      "recall_at_5": -0.0476,
+      "mrr": -0.0214,
+      "ndcg_at_5": -0.0373
+    }
+  },
+  "end_to_end_level": {
+    "total_cases": 27,
+    "in_scope_cases": 21,
+    "oos_cases": 6,
+    "faithfulness": 0.9213,
+    "abstention_correctness": 1.0,
+    "citation_validity": 1.0,
+    "latency_p50_ms": 31.17,
+    "latency_p95_ms": 40.58,
+    "cases": [
+      {
+        "id": "g01",
+        "difficulty": "standard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.9184,
+        "citation_valid": true,
+        "top_similarity": 0.645,
+        "retrieved_pages": [
+          10,
+          9,
+          1,
+          125,
+          42
+        ],
+        "passed": true
+      },
+      {
+        "id": "g02",
+        "difficulty": "standard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.8824,
+        "citation_valid": true,
+        "top_similarity": 0.5022,
+        "retrieved_pages": [
+          11,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "id": "g03",
+        "difficulty": "standard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.9091,
+        "citation_valid": true,
+        "top_similarity": 0.727,
+        "retrieved_pages": [
+          23,
+          32,
+          80,
+          27,
+          19
+        ],
+        "passed": true
+      },
+      {
+        "id": "g04",
+        "difficulty": "standard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.9444,
+        "citation_valid": true,
+        "top_similarity": 0.747,
+        "retrieved_pages": [
+          28,
+          27,
+          32,
+          23,
+          80
+        ],
+        "passed": true
+      },
+      {
+        "id": "g05",
+        "difficulty": "standard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.9167,
+        "citation_valid": true,
+        "top_similarity": 0.525,
+        "retrieved_pages": [
+          36,
+          45,
+          33,
+          1,
+          46
+        ],
+        "passed": true
+      },
+      {
+        "id": "g06",
+        "difficulty": "standard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.9231,
+        "citation_valid": true,
+        "top_similarity": 0.5933,
+        "retrieved_pages": [
+          41,
+          1,
+          44,
+          46,
+          45
+        ],
+        "passed": true
+      },
+      {
+        "id": "g07",
+        "difficulty": "standard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.9362,
+        "citation_valid": true,
+        "top_similarity": 0.6898,
+        "retrieved_pages": [
+          49,
+          48,
+          52,
+          51,
+          49
+        ],
+        "passed": true
+      },
+      {
+        "id": "g08",
+        "difficulty": "hard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.9531,
+        "citation_valid": true,
+        "top_similarity": 0.4994,
+        "retrieved_pages": [
+          59,
+          54,
+          59,
+          59,
+          60
+        ],
+        "passed": true
+      },
+      {
+        "id": "g09",
+        "difficulty": "synthetic",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.9091,
+        "citation_valid": true,
+        "top_similarity": 0.5981,
+        "retrieved_pages": [
+          66,
+          66
+        ],
+        "passed": true
+      },
+      {
+        "id": "g10",
+        "difficulty": "standard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.9545,
+        "citation_valid": true,
+        "top_similarity": 0.4416,
+        "retrieved_pages": [
+          67,
+          77
+        ],
+        "passed": true
+      },
+      {
+        "id": "g11",
+        "difficulty": "standard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.9107,
+        "citation_valid": true,
+        "top_similarity": 0.6232,
+        "retrieved_pages": [
+          1,
+          72,
+          101,
+          77
+        ],
+        "passed": true
+      },
+      {
+        "id": "g12",
+        "difficulty": "standard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.925,
+        "citation_valid": true,
+        "top_similarity": 0.5383,
+        "retrieved_pages": [
+          91,
+          81
+        ],
+        "passed": true
+      },
+      {
+        "id": "g13",
+        "difficulty": "hard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.9111,
+        "citation_valid": true,
+        "top_similarity": 0.602,
+        "retrieved_pages": [
+          86,
+          120,
+          132,
+          86,
+          92
+        ],
+        "passed": true
+      },
+      {
+        "id": "g14",
+        "difficulty": "hard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.8824,
+        "citation_valid": true,
+        "top_similarity": 0.6876,
+        "retrieved_pages": [
+          103,
+          98,
+          102,
+          96,
+          103
+        ],
+        "passed": true
+      },
+      {
+        "id": "g15",
+        "difficulty": "hard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.9524,
+        "citation_valid": true,
+        "top_similarity": 0.6402,
+        "retrieved_pages": [
+          110,
+          113,
+          114,
+          97
+        ],
+        "passed": true
+      },
+      {
+        "id": "g16",
+        "difficulty": "standard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.92,
+        "citation_valid": true,
+        "top_similarity": 0.6053,
+        "retrieved_pages": [
+          121,
+          128,
+          123,
+          128,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "id": "g17",
+        "difficulty": "standard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.9434,
+        "citation_valid": true,
+        "top_similarity": 0.6449,
+        "retrieved_pages": [
+          1,
+          138,
+          1,
+          137,
+          140
+        ],
+        "passed": true
+      },
+      {
+        "id": "g18",
+        "difficulty": "hard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.9556,
+        "citation_valid": true,
+        "top_similarity": 0.5435,
+        "retrieved_pages": [
+          139,
+          140,
+          141,
+          1,
+          137
+        ],
+        "passed": true
+      },
+      {
+        "id": "g19",
+        "difficulty": "hard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.8571,
+        "citation_valid": true,
+        "top_similarity": 0.8661,
+        "retrieved_pages": [
+          1
+        ],
+        "passed": true
+      },
+      {
+        "id": "g20",
+        "difficulty": "hard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.92,
+        "citation_valid": true,
+        "top_similarity": 0.6279,
+        "retrieved_pages": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "id": "g21",
+        "difficulty": "hard",
+        "should_abstain": false,
+        "abstained": false,
+        "faithfulness": 0.9231,
+        "citation_valid": true,
+        "top_similarity": 0.6516,
+        "retrieved_pages": [
+          1,
+          57,
+          1,
+          139,
+          19
+        ],
+        "passed": true
+      },
+      {
+        "id": "g22",
+        "difficulty": "standard",
+        "should_abstain": true,
+        "abstained": true,
+        "top_similarity": 0.2839,
+        "passed": true
+      },
+      {
+        "id": "g23",
+        "difficulty": "standard",
+        "should_abstain": true,
+        "abstained": true,
+        "top_similarity": 0.2588,
+        "passed": true
+      },
+      {
+        "id": "g24",
+        "difficulty": "standard",
+        "should_abstain": true,
+        "abstained": true,
+        "top_similarity": 0.1755,
+        "passed": true
+      },
+      {
+        "id": "g25",
+        "difficulty": "standard",
+        "should_abstain": true,
+        "abstained": true,
+        "top_similarity": 0.2837,
+        "passed": true
+      },
+      {
+        "id": "g26",
+        "difficulty": "standard",
+        "should_abstain": true,
+        "abstained": true,
+        "top_similarity": 0.1854,
+        "passed": true
+      },
+      {
+        "id": "g27",
+        "difficulty": "hard",
+        "should_abstain": true,
+        "abstained": true,
+        "top_similarity": 0.3537,
+        "passed": true
+      }
+    ]
+  },
+  "stochasticity": {
+    "seed": 42,
+    "recall_at_5_diff": 0.0,
+    "mrr_diff": 0.0,
+    "faithfulness_diff": 0.0,
+    "abstention_diff": 0.0,
+    "p95_latency_diff_ms": 0.51,
+    "explanation": "With fixed random seeds, deterministic embedding vectors and mock/low-T decoding yield 0.0 variation on quality metrics; only OS CPU scheduling causes minor latency_p95_ms jitter."
+  }
+}

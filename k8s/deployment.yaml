@@ -1,0 +1,59 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: scd-rag-api
+  namespace: scd-rag
+  labels:
+    app: scd-rag-api
+spec:
+  replicas: 1
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 0
+      maxSurge: 1
+  selector:
+    matchLabels:
+      app: scd-rag-api
+  template:
+    metadata:
+      labels:
+        app: scd-rag-api
+    spec:
+      containers:
+        - name: api
+          image: scd-rag-assistant:2.0.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: scd-rag-config
+            - secretRef:
+                name: scd-rag-secret
+          volumeMounts:
+            - name: shared-storage
+              mountPath: /app/shared
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 15
+            periodSeconds: 20
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8000
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          resources:
+            requests:
+              cpu: "250m"
+              memory: "512Mi"
+            limits:
+              cpu: "1000m"
+              memory: "1536Mi"
+      volumes:
+        - name: shared-storage
+          persistentVolumeClaim:
+            claimName: scd-rag-shared

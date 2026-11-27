@@ -1,0 +1,32 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: scd-rag-config
+  namespace: scd-rag
+data:
+  GEMINI_MODEL: "gemini-3.5-flash-lite"
+  MOCK_LLM: "true"
+  ALLOW_API_INGEST: "false"
+  CHROMA_HOST: "chromadb"
+  CHROMA_PORT: "8000"
+  COLLECTION_NAME: "scd_course_docs"
+  COLLECTION_VERSION: "1.0.0"
+  EMBEDDING_MODEL: "all-MiniLM-L6-v2"
+  EMBEDDING_VERSION: "1.0.0"
+  DOCS_DIR: "/app/data/batch_a"
+  DATALAKE_DIR: "/app/shared/datalake"
+  QUARANTINE_DIR: "/app/shared/quarantine"
+  ARCHIVE_DIR: "/app/shared/archive"
+  MANIFEST_PATH: "/app/shared/manifest.json"
+  EVAL_RESULTS_DIR: "/app/shared/eval_results"
+  TRACES_PATH: "/app/shared/traces/traces.jsonl"
+  QUERY_LOG_PATH: "/app/shared/traces/traces.jsonl"
+  GOLDEN_DATASET_PATH: "/app/eval/golden.jsonl"
+  GATE_CONFIG_PATH: "/app/config/release_gate.json"
+  CHUNK_SIZE: "500"
+  CHUNK_OVERLAP: "100"
+  TOP_K: "5"
+  MIN_SIMILARITY: "0.40"
+  RERANKER_ENABLED: "true"
+  CACHE_ENABLED: "true"
+  LOG_LEVEL: "INFO"

@@ -1,0 +1,42 @@
+{"id": "l01", "query": "What are the three layers in the SCD Assistant architecture?", "topic": "architecture"}
+{"id": "l02", "query": "Explain why the browser should not call Ollama directly", "topic": "architecture"}
+{"id": "l03", "query": "How does a system prompt differ from a user prompt?", "topic": "prompts"}
+{"id": "l04", "query": "List the rules for writing a clear system prompt", "topic": "prompts"}
+{"id": "l05", "query": "Why do LLMs forget what was asked earlier in the chat?", "topic": "context"}
+{"id": "l06", "query": "How does the sliding window trim older conversation turns?", "topic": "context"}
+{"id": "l07", "query": "What problems happen when the context window overflows?", "topic": "context"}
+{"id": "l08", "query": "How does rolling summarization preserve earlier context?", "topic": "context"}
+{"id": "l09", "query": "Why is LLM fluency different from factuality?", "topic": "hallucination"}
+{"id": "l10", "query": "What are the five levers to mitigate hallucinations?", "topic": "hallucination"}
+{"id": "l11", "query": "Why doesn't temperature 0 cure hallucination?", "topic": "sampling"}
+{"id": "l12", "query": "Compare zero-shot, one-shot, and few-shot prompting", "topic": "prompts"}
+{"id": "l13", "query": "Why does Chain of Thought reason first before answering?", "topic": "prompts"}
+{"id": "l14", "query": "How does temperature scale logits before softmax?", "topic": "sampling"}
+{"id": "l15", "query": "Compare top-k and top-p nucleus sampling", "topic": "sampling"}
+{"id": "l16", "query": "How does constrained decoding enforce a Pydantic schema?", "topic": "schemas"}
+{"id": "l17", "query": "Which responses must never be served from semantic cache?", "topic": "caching"}
+{"id": "l18", "query": "How does cosine similarity work on embedding vectors?", "topic": "caching"}
+{"id": "l19", "query": "What is the role of the FastAPI backend in SCD Assistant?", "topic": "architecture"}
+{"id": "l20", "query": "What does context dilution mean on a crowded desk?", "topic": "context"}
+{"id": "l21", "query": "Why should accuracy rules give the model permission to say I'm not certain?", "topic": "hallucination"}
+{"id": "l22", "query": "How are user/assistant example pairs formatted in few-shot chat?", "topic": "prompts"}
+{"id": "l23", "query": "What happens to wrong tokens when top-k=2 is applied?", "topic": "sampling"}
+{"id": "l24", "query": "Why does schema validation still need a retry and fallback?", "topic": "schemas"}
+{"id": "l25", "query": "How do ChromaDB embeddings power both semantic cache and RAG?", "topic": "caching"}
+{"id": "l26", "query": "What two lifecycles make up RAGOps?", "topic": "ragops"}
+{"id": "l27", "query": "How do retrieval guardrails stop poisoned chunks?", "topic": "ragops"}
+{"id": "l28", "query": "What changed in SCD Assistant architecture v2?", "topic": "architecture"}
+{"id": "l29", "query": "How do Kubernetes livenessProbe and readinessProbe differ?", "topic": "kubernetes_ops"}
+{"id": "l30", "query": "What is a Kubernetes PersistentVolumeClaim used for in stateful apps?", "topic": "kubernetes_ops"}
+{"id": "l31", "query": "How does kubectl rollout undo revert a failed Deployment?", "topic": "kubernetes_ops"}
+{"id": "l32", "query": "What is the difference between a Kubernetes Job and CronJob?", "topic": "kubernetes_ops"}
+{"id": "l33", "query": "How do ConfigMaps inject thresholds into pods without rebuilding images?", "topic": "kubernetes_ops"}
+{"id": "l34", "query": "How does Docker multi-stage build reduce container image size?", "topic": "container_ci"}
+{"id": "l35", "query": "How do GitHub Actions release gates block failing PRs?", "topic": "container_ci"}
+{"id": "l36", "query": "What are the SOLID Single Responsibility and Open-Closed principles?", "topic": "software_design"}
+{"id": "l37", "query": "Explain Dependency Injection using OrderService and PaymentGateway", "topic": "software_design"}
+{"id": "l38", "query": "What is the Strategy design pattern in Java or Python?", "topic": "software_design"}
+{"id": "l39", "query": "How does the Observer pattern cause memory leaks if listeners stay registered?", "topic": "software_design"}
+{"id": "l40", "query": "How do unit tests use mocks to isolate database dependencies?", "topic": "software_design"}
+{"id": "l41", "query": "How does a Kubernetes StatefulSet guarantee stable network identities?", "topic": "kubernetes_ops"}
+{"id": "l42", "query": "What is the difference between ClusterIP and NodePort Services in Minikube?", "topic": "kubernetes_ops"}

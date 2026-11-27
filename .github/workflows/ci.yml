@@ -1,0 +1,49 @@
+name: RAGOps CI & Release Gate
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+
+jobs:
+  test-and-release-gate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies (CPU PyTorch + project requirements)
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+
+      - name: Run unit and integration tests
+        env:
+          MOCK_LLM: "true"
+        run: pytest
+
+      - name: Ingest Batch A & Batch B (Part A)
+        run: |
+          python scripts/ingest.py --dir data/batch_a --batch-name batch_a
+          python scripts/ingest.py --dir data/batch_b --batch-name batch_b
+
+      - name: Run Part B Three-Level Evaluation & Part C Release Gate
+        env:
+          MOCK_LLM: "true"
+        run: |
+          python -m src.ragops.evaluator --label ci_baseline
+          python -m src.ragops.release_gate --candidate-label ci_pass --candidate-top-k 6 --candidate-prompt-version v2
+
+      - name: Upload evaluation artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-results
+          path: eval/results/

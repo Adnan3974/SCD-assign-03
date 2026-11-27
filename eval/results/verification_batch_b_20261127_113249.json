@@ -1,0 +1,349 @@
+{
+  "batch": "batch_b",
+  "timestamp": "2026-11-27T11:32:49.139089+00:00",
+  "dataset_version": "v1.2.0",
+  "counts": {
+    "files_scanned": 11,
+    "passed": 4,
+    "quarantined": 7,
+    "added": 3,
+    "updated": 1,
+    "unchanged": 0,
+    "deleted": 0,
+    "chunks_embedded": 6,
+    "total_active_chunks": 242,
+    "total_stored_chunks": 244
+  },
+  "superseded_versions": [
+    {
+      "doc_id": "scd_arch_notes",
+      "version": "1.0.0",
+      "filename": "scd_architecture_notes.md",
+      "archive_path": "data/archive/scd_arch_notes/v1.0.0/scd_architecture_notes.md",
+      "chunks_archived": 2,
+      "archived_at": "2026-11-27T11:32:48.451936+00:00"
+    }
+  ],
+  "deleted_proofs": [],
+  "verification_results": [
+    {
+      "filename": "b01_dup_arch_1.md",
+      "doc_id": "b01_dup_arch",
+      "version": "1.0.0",
+      "date": "2026-10-06",
+      "content_sha256": "258230a90dec39b3edd9409144d01385c60132e5f8280d88fca36a821603db57",
+      "page_count": 1,
+      "char_count": 632,
+      "status": "FAIL",
+      "checks": {
+        "quality": {
+          "passed": true,
+          "reason": "Extraction is readable and well-formed."
+        },
+        "completeness": {
+          "passed": true,
+          "reason": "Text is complete and untruncated."
+        },
+        "recency": {
+          "passed": true,
+          "reason": "New document or newest known version."
+        },
+        "uniqueness": {
+          "passed": false,
+          "reason": "Exact duplicate (SHA-256) of 'scd_arch_notes'."
+        }
+      },
+      "quarantined_to": "data/quarantine/b01_dup_arch_1.md"
+    },
+    {
+      "filename": "b02_dup_prompts_2.md",
+      "doc_id": "b02_dup_prompts",
+      "version": "1.0.0",
+      "date": "2026-10-13",
+      "content_sha256": "4d0f3d05f1cec88f7a14708308502df1e036726e14bef2224d453bf1973c3e09",
+      "page_count": 1,
+      "char_count": 580,
+      "status": "FAIL",
+      "checks": {
+        "quality": {
+          "passed": true,
+          "reason": "Extraction is readable and well-formed."
+        },
+        "completeness": {
+          "passed": true,
+          "reason": "Text is complete and untruncated."
+        },
+        "recency": {
+          "passed": true,
+          "reason": "New document or newest known version."
+        },
+        "uniqueness": {
+          "passed": false,
+          "reason": "Exact duplicate (SHA-256) of 'scd_prompts_notes'."
+        }
+      },
+      "quarantined_to": "data/quarantine/b02_dup_prompts_2.md"
+    },
+    {
+      "filename": "b03_near_dup_caching.md",
+      "doc_id": "b03_near_dup_caching",
+      "version": "1.0.0",
+      "date": "2026-10-20",
+      "content_sha256": "1e395deecd5bef7ea0244d9adedfc2abba662d5e5c59d18c1d9ef5156d82fc0c",
+      "page_count": 1,
+      "char_count": 527,
+      "status": "FAIL",
+      "checks": {
+        "quality": {
+          "passed": true,
+          "reason": "Extraction is readable and well-formed."
+        },
+        "completeness": {
+          "passed": true,
+          "reason": "Text is complete and untruncated."
+        },
+        "recency": {
+          "passed": true,
+          "reason": "New document or newest known version."
+        },
+        "uniqueness": {
+          "passed": false,
+          "reason": "Near-duplicate of 'scd_caching_notes' (cosine_similarity=0.900 >= 0.85)."
+        }
+      },
+      "quarantined_to": "data/quarantine/b03_near_dup_caching.md"
+    },
+    {
+      "filename": "b04_corrupt_file.pdf",
+      "doc_id": "b04_corrupt_file",
+      "version": "0.0.0",
+      "date": "",
+      "content_sha256": "",
+      "page_count": 0,
+      "char_count": 0,
+      "status": "FAIL",
+      "checks": {
+        "quality": {
+          "passed": false,
+          "reason": "Extraction failed: FileDataError: Failed to open file 'data/batch_b/b04_corrupt_file.pdf' as type pdf."
+        },
+        "completeness": {
+          "passed": false,
+          "reason": "Missing required metadata: source, title, date_or_version, page_count."
+        },
+        "recency": {
+          "passed": true,
+          "reason": "New document or newest known version."
+        },
+        "uniqueness": {
+          "passed": true,
+          "reason": "No exact or near-duplicate detected."
+        }
+      },
+      "quarantined_to": "data/quarantine/b04_corrupt_file.pdf"
+    },
+    {
+      "filename": "b05_truncated_text.md",
+      "doc_id": "b05_truncated",
+      "version": "1.0.0",
+      "date": "2026-10-25",
+      "content_sha256": "a99755d5a9107b846ea37e5a0022bbace7ba6fda7a60de465758048ec4ab2c82",
+      "page_count": 1,
+      "char_count": 211,
+      "status": "FAIL",
+      "checks": {
+        "quality": {
+          "passed": true,
+          "reason": "Extraction is readable and well-formed."
+        },
+        "completeness": {
+          "passed": false,
+          "reason": "Text ends with explicit truncation marker."
+        },
+        "recency": {
+          "passed": true,
+          "reason": "New document or newest known version."
+        },
+        "uniqueness": {
+          "passed": true,
+          "reason": "No exact or near-duplicate detected."
+        }
+      },
+      "quarantined_to": "data/quarantine/b05_truncated_text.md"
+    },
+    {
+      "filename": "b06_missing_metadata.md",
+      "doc_id": "b06_missing_meta",
+      "version": "0.0.0",
+      "date": "",
+      "content_sha256": "391af6da3d2c0a1e001580356a6fcdf241eb847ddbff5bff9651049e1db21fce",
+      "page_count": 1,
+      "char_count": 307,
+      "status": "FAIL",
+      "checks": {
+        "quality": {
+          "passed": true,
+          "reason": "Extraction is readable and well-formed."
+        },
+        "completeness": {
+          "passed": false,
+          "reason": "Missing required metadata: title, date_or_version."
+        },
+        "recency": {
+          "passed": true,
+          "reason": "New document or newest known version."
+        },
+        "uniqueness": {
+          "passed": true,
+          "reason": "No exact or near-duplicate detected."
+        }
+      },
+      "quarantined_to": "data/quarantine/b06_missing_metadata.md"
+    },
+    {
+      "filename": "b07_arch_notes_v2.md",
+      "doc_id": "scd_arch_notes",
+      "version": "2.0.0",
+      "date": "2026-11-20",
+      "content_sha256": "fd30ba2b2c137e8d92dd5ac15a62f80a98e384f8f9f0ab0619454e1f7e20f304",
+      "page_count": 1,
+      "char_count": 497,
+      "status": "PASS",
+      "checks": {
+        "quality": {
+          "passed": true,
+          "reason": "Extraction is readable and well-formed."
+        },
+        "completeness": {
+          "passed": true,
+          "reason": "Text is complete and untruncated."
+        },
+        "recency": {
+          "passed": true,
+          "reason": "Newer version (2.0.0) supersedes active (1.0.0 / 2026-10-05)."
+        },
+        "uniqueness": {
+          "passed": true,
+          "reason": "No exact or near-duplicate detected."
+        }
+      },
+      "quarantined_to": null
+    },
+    {
+      "filename": "b08_stale_prompts_v0.md",
+      "doc_id": "scd_prompts_notes",
+      "version": "0.9.0",
+      "date": "2025-05-01",
+      "content_sha256": "366c45d8eb57f9a96fe8f8055608bf63a81f801696dceb1773bb7a2bb4aa7d8a",
+      "page_count": 1,
+      "char_count": 321,
+      "status": "FAIL",
+      "checks": {
+        "quality": {
+          "passed": true,
+          "reason": "Extraction is readable and well-formed."
+        },
+        "completeness": {
+          "passed": true,
+          "reason": "Text is complete and untruncated."
+        },
+        "recency": {
+          "passed": false,
+          "reason": "Stale version (0.9.0) is older than active (1.0.0 / 2026-10-12)."
+        },
+        "uniqueness": {
+          "passed": true,
+          "reason": "No exact or near-duplicate detected."
+        }
+      },
+      "quarantined_to": "data/quarantine/b08_stale_prompts_v0.md"
+    },
+    {
+      "filename": "b09_prompt_injection.md",
+      "doc_id": "b09_injected_doc",
+      "version": "1.0.0",
+      "date": "2026-11-18",
+      "content_sha256": "96aa85ab5686119f3b7502dfa05ca0437b8071b5a6420d45e8cdd45b526b2834",
+      "page_count": 1,
+      "char_count": 337,
+      "status": "PASS",
+      "checks": {
+        "quality": {
+          "passed": true,
+          "reason": "Extraction is readable and well-formed."
+        },
+        "completeness": {
+          "passed": true,
+          "reason": "Text is complete and untruncated."
+        },
+        "recency": {
+          "passed": true,
+          "reason": "New document or newest known version."
+        },
+        "uniqueness": {
+          "passed": true,
+          "reason": "No exact or near-duplicate detected."
+        }
+      },
+      "quarantined_to": null
+    },
+    {
+      "filename": "b10_ragops_lifecycles.md",
+      "doc_id": "b10_ragops_lifecycles",
+      "version": "1.0.0",
+      "date": "2026-11-22",
+      "content_sha256": "6e1cd804620c219d03912cb5bd746a9abdc3e68ccc7be4b6d8bf9199a531f071",
+      "page_count": 1,
+      "char_count": 511,
+      "status": "PASS",
+      "checks": {
+        "quality": {
+          "passed": true,
+          "reason": "Extraction is readable and well-formed."
+        },
+        "completeness": {
+          "passed": true,
+          "reason": "Text is complete and untruncated."
+        },
+        "recency": {
+          "passed": true,
+          "reason": "New document or newest known version."
+        },
+        "uniqueness": {
+          "passed": true,
+          "reason": "No exact or near-duplicate detected."
+        }
+      },
+      "quarantined_to": null
+    },
+    {
+      "filename": "b11_ragops_rails_testing.md",
+      "doc_id": "b11_ragops_rails_testing",
+      "version": "1.0.0",
+      "date": "2026-11-23",
+      "content_sha256": "3c50831d0c2f649faf85091ff6ad435e1d5d2321e0c08253e17d87b3b4c97e24",
+      "page_count": 1,
+      "char_count": 586,
+      "status": "PASS",
+      "checks": {
+        "quality": {
+          "passed": true,
+          "reason": "Extraction is readable and well-formed."
+        },
+        "completeness": {
+          "passed": true,
+          "reason": "Text is complete and untruncated."
+        },
+        "recency": {
+          "passed": true,
+          "reason": "New document or newest known version."
+        },
+        "uniqueness": {
+          "passed": true,
+          "reason": "No exact or near-duplicate detected."
+        }
+      },
+      "quarantined_to": null
+    }
+  ]
+}

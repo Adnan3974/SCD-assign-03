@@ -1,0 +1,34 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: scd-rag-ingest
+  namespace: scd-rag
+spec:
+  backoffLimit: 2
+  template:
+    spec:
+      restartPolicy: OnFailure
+      containers:
+        - name: ingest
+          image: scd-rag-assistant:2.0.0
+          imagePullPolicy: IfNotPresent
+          command: ["python", "scripts/ingest.py", "--dir", "/app/data/batch_a", "--batch-name", "batch_a"]
+          envFrom:
+            - configMapRef:
+                name: scd-rag-config
+            - secretRef:
+                name: scd-rag-secret
+          volumeMounts:
+            - name: shared-storage
+              mountPath: /app/shared
+          resources:
+            requests:
+              cpu: "200m"
+              memory: "512Mi"
+            limits:
+              cpu: "1000m"
+              memory: "1536Mi"
+      volumes:
+        - name: shared-storage
+          persistentVolumeClaim:
+            claimName: scd-rag-shared

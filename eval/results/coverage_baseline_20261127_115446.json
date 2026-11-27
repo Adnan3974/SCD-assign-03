@@ -1,0 +1,204 @@
+{
+  "query_coverage": {
+    "timestamp": "2026-11-27T11:54:46.859756+00:00",
+    "golden_question_count": 27,
+    "live_query_count": 42,
+    "similarity_threshold": 0.42,
+    "min_coverage_target": 0.85,
+    "covered_queries": 25,
+    "uncovered_queries": 17,
+    "coverage_ratio": 0.5952,
+    "coverage_passed": false,
+    "uncovered_topics": {
+      "container_ci": {
+        "count": 2,
+        "queries": [
+          {
+            "id": "l34",
+            "query": "How does Docker multi-stage build reduce container image size?",
+            "max_similarity": 0.2969,
+            "closest_golden": "How does the RAGOps framework combine the DevOps pipeline and data management lifecycles?"
+          },
+          {
+            "id": "l35",
+            "query": "How do GitHub Actions release gates block failing PRs?",
+            "max_similarity": 0.171,
+            "closest_golden": "List the five rules for writing a strong system prompt."
+          }
+        ]
+      },
+      "hallucination": {
+        "count": 1,
+        "queries": [
+          {
+            "id": "l21",
+            "query": "Why should accuracy rules give the model permission to say I'm not certain?",
+            "max_similarity": 0.2967,
+            "closest_golden": "Why does Chain of Thought ask the model to reason first and answer last?"
+          }
+        ]
+      },
+      "kubernetes_ops": {
+        "count": 7,
+        "queries": [
+          {
+            "id": "l29",
+            "query": "How do Kubernetes livenessProbe and readinessProbe differ?",
+            "max_similarity": 0.3344,
+            "closest_golden": "How does the RAGOps framework combine the DevOps pipeline and data management lifecycles?"
+          },
+          {
+            "id": "l30",
+            "query": "What is a Kubernetes PersistentVolumeClaim used for in stateful apps?",
+            "max_similarity": 0.3002,
+            "closest_golden": "How does the RAGOps framework combine the DevOps pipeline and data management lifecycles?"
+          },
+          {
+            "id": "l31",
+            "query": "How does kubectl rollout undo revert a failed Deployment?",
+            "max_similarity": 0.2488,
+            "closest_golden": "How does the RAGOps framework combine the DevOps pipeline and data management lifecycles?"
+          },
+          {
+            "id": "l32",
+            "query": "What is the difference between a Kubernetes Job and CronJob?",
+            "max_similarity": 0.3371,
+            "closest_golden": "How does the RAGOps framework combine the DevOps pipeline and data management lifecycles?"
+          },
+          {
+            "id": "l33",
+            "query": "How do ConfigMaps inject thresholds into pods without rebuilding images?",
+            "max_similarity": 0.164,
+            "closest_golden": "How does top-p sampling adapt to confident versus open moments compared to top-k?"
+          },
+          {
+            "id": "l41",
+            "query": "How does a Kubernetes StatefulSet guarantee stable network identities?",
+            "max_similarity": 0.1876,
+            "closest_golden": "How do I configure a PostgreSQL replication cluster on AWS RDS?"
+          },
+          {
+            "id": "l42",
+            "query": "What is the difference between ClusterIP and NodePort Services in Minikube?",
+            "max_similarity": 0.2965,
+            "closest_golden": "How do I configure a PostgreSQL replication cluster on AWS RDS?"
+          }
+        ]
+      },
+      "ragops": {
+        "count": 1,
+        "queries": [
+          {
+            "id": "l27",
+            "query": "How do retrieval guardrails stop poisoned chunks?",
+            "max_similarity": 0.3742,
+            "closest_golden": "What roles do Input, Dialog, Retrieval, and Output guardrails play in RAGOps?"
+          }
+        ]
+      },
+      "sampling": {
+        "count": 1,
+        "queries": [
+          {
+            "id": "l23",
+            "query": "What happens to wrong tokens when top-k=2 is applied?",
+            "max_similarity": 0.3215,
+            "closest_golden": "How does top-p sampling adapt to confident versus open moments compared to top-k?"
+          }
+        ]
+      },
+      "software_design": {
+        "count": 5,
+        "queries": [
+          {
+            "id": "l36",
+            "query": "What are the SOLID Single Responsibility and Open-Closed principles?",
+            "max_similarity": 0.2838,
+            "closest_golden": "What are the three layers in the first SCD Assistant architecture?"
+          },
+          {
+            "id": "l37",
+            "query": "Explain Dependency Injection using OrderService and PaymentGateway",
+            "max_similarity": 0.1876,
+            "closest_golden": "Give four reasons why the browser should not talk directly to the LLM server."
+          },
+          {
+            "id": "l38",
+            "query": "What is the Strategy design pattern in Java or Python?",
+            "max_similarity": 0.254,
+            "closest_golden": "List the five rules for writing a strong system prompt."
+          },
+          {
+            "id": "l39",
+            "query": "How does the Observer pattern cause memory leaks if listeners stay registered?",
+            "max_similarity": 0.2951,
+            "closest_golden": "What four things go wrong when a model's context window gets crowded?"
+          },
+          {
+            "id": "l40",
+            "query": "How do unit tests use mocks to isolate database dependencies?",
+            "max_similarity": 0.1762,
+            "closest_golden": "What is the minimum university attendance percentage required to sit in final exams?"
+          }
+        ]
+      }
+    }
+  },
+  "trace_drift_summary": {
+    "dataset_version": "v1.3.0",
+    "total_kb_pages": 155,
+    "covered_pages_count": 16,
+    "kb_page_coverage_ratio": 0.1032,
+    "total_logged_queries": 6,
+    "mean_top_similarity": 0.5229,
+    "abstention_rate": 0.3333,
+    "low_confidence_rate": 0.3333,
+    "drift_status": "ALERT",
+    "alerts": [
+      "High abstention spike: abstention_rate=0.333 > 0.3",
+      "Knowledge gap alert: low_confidence_rate=0.333 > 0.25"
+    ],
+    "top_retrieved_pages": [
+      {
+        "page_key": "lec06_ai_eng:p10",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p9",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p125",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p73",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p42",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p110",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p114",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p113",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p109",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p97",
+        "hits": 1
+      }
+    ]
+  }
+}

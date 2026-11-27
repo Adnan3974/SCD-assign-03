@@ -1,0 +1,36 @@
+{
+  "paraphrase_pairs": [
+    ["What is SOLID?", "Explain the SOLID principles"],
+    ["Why do LLMs forget previous messages?", "Why does the chatbot have no memory of earlier turns?"],
+    ["How does temperature affect token sampling?", "What does changing temperature do to next-token probabilities?"],
+    ["What is top-p sampling?", "How does nucleus sampling pick candidate tokens?"],
+    ["Why is a backend needed between the UI and model?", "Why should the browser not call the LLM directly?"],
+    ["What is hallucination in LLMs?", "Why do language models invent confident false facts?"],
+    ["How does semantic caching save cost?", "How can we avoid paying twice for paraphrased questions?"],
+    ["What is the context window?", "What is the maximum token budget a model sees per call?"],
+    ["How does rolling summarization work?", "How do we compress old conversation turns into a running summary?"],
+    ["What is constrained decoding?", "How does passing a JSON schema force valid structured output?"],
+    ["What is zero-shot prompting?", "How does prompting work when no examples are provided?"],
+    ["What is Chain of Thought prompting?", "Why does asking the model to reason step by step help?"],
+    ["How does grounding reduce hallucinations?", "How does putting retrieved slides in the prompt stop guessing?"],
+    ["What is cosine similarity?", "How do we measure the angle between two embedding vectors?"],
+    ["What should never be cached in a semantic cache?", "Which answers must be excluded from semantic cache hits?"]
+  ],
+  "unrelated_pairs": [
+    ["What is SOLID?", "How do I bake sourdough bread at home?"],
+    ["Why do LLMs forget previous messages?", "What is the capital city of Argentina?"],
+    ["How does temperature affect token sampling?", "Where can I buy fresh mangoes in Islamabad?"],
+    ["What is top-p sampling?", "How do tectonic plates cause earthquakes?"],
+    ["Why is a backend needed between the UI and model?", "What is the boiling point of liquid nitrogen?"],
+    ["What is hallucination in LLMs?", "How many players are on a cricket field?"],
+    ["How does semantic caching save cost?", "Which vitamin is abundant in oranges?"],
+    ["What is the context window?", "How do photosynthesis reactions occur in chloroplasts?"],
+    ["How does rolling summarization work?", "What is the distance from Earth to Mars?"],
+    ["What is constrained decoding?", "How do you tune a six-string acoustic guitar?"],
+    ["What is zero-shot prompting?", "When did the Roman Empire fall?"],
+    ["What is Chain of Thought prompting?", "How is cheddar cheese aged in caves?"],
+    ["How does grounding reduce hallucinations?", "What is the atomic mass of uranium?"],
+    ["What is cosine similarity?", "How do penguins survive Antarctic winters?"],
+    ["What should never be cached in a semantic cache?", "Which brush works best for oil painting?"]
+  ]
+}

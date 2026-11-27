@@ -1,0 +1,50 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: scd-rag-eval-candidate
+  namespace: scd-rag
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: eval-candidate
+          image: scd-rag-assistant:2.0.0
+          imagePullPolicy: IfNotPresent
+          command:
+            [
+              "python",
+              "-m",
+              "src.ragops.release_gate",
+              "--candidate-label",
+              "k8s_candidate",
+              "--candidate-top-k",
+              "6",
+              "--candidate-prompt-version",
+              "v2",
+            ]
+          envFrom:
+            - configMapRef:
+                name: scd-rag-config
+            - configMapRef:
+                name: scd-rag-gate-config
+            - secretRef:
+                name: scd-rag-secret
+          env:
+            - name: COLLECTION_NAME
+              value: "scd_course_docs_candidate"
+          volumeMounts:
+            - name: shared-storage
+              mountPath: /app/shared
+          resources:
+            requests:
+              cpu: "250m"
+              memory: "512Mi"
+            limits:
+              cpu: "1000m"
+              memory: "1536Mi"
+      volumes:
+        - name: shared-storage
+          persistentVolumeClaim:
+            claimName: scd-rag-shared

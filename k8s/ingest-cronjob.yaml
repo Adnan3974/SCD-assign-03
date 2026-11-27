@@ -1,0 +1,40 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: scd-rag-ingest-cron
+  namespace: scd-rag
+spec:
+  schedule: "0 * * * *"
+  concurrencyPolicy: Forbid
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      backoffLimit: 1
+      template:
+        spec:
+          restartPolicy: OnFailure
+          containers:
+            - name: ingest
+              image: scd-rag-assistant:2.0.0
+              imagePullPolicy: IfNotPresent
+              command: ["python", "scripts/ingest.py", "--dir", "/app/data/batch_a", "--batch-name", "scheduled"]
+              envFrom:
+                - configMapRef:
+                    name: scd-rag-config
+                - secretRef:
+                    name: scd-rag-secret
+              volumeMounts:
+                - name: shared-storage
+                  mountPath: /app/shared
+              resources:
+                requests:
+                  cpu: "200m"
+                  memory: "512Mi"
+                limits:
+                  cpu: "1000m"
+                  memory: "1536Mi"
+          volumes:
+            - name: shared-storage
+              persistentVolumeClaim:
+                claimName: scd-rag-shared

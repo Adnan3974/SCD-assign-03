@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+k8s/secret.local.yaml
+
+# Runtime caches & vector DB
+.chroma/
+chroma_db/
+logs/
+
+# Runtime generated data lake copies (keep source batches & manifest tracked)
+data/datalake/
+data/quarantine/
+data/archive/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/settings.json

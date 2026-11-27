@@ -1,0 +1,18 @@
+services:
+  rag-api:
+    build: .
+    container_name: scd-rag-assistant
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - CHROMA_DIR=/app/.chroma
+      - QUERY_LOG_PATH=/app/logs/queries.jsonl
+    volumes:
+      - chroma_data:/app/.chroma
+      - rag_logs:/app/logs
+
+volumes:
+  chroma_data:
+  rag_logs:

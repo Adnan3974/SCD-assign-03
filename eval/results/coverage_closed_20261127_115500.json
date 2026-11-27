@@ -1,0 +1,116 @@
+{
+  "query_coverage": {
+    "timestamp": "2026-11-27T11:55:00.093566+00:00",
+    "golden_question_count": 35,
+    "live_query_count": 42,
+    "similarity_threshold": 0.42,
+    "min_coverage_target": 0.85,
+    "covered_queries": 38,
+    "uncovered_queries": 4,
+    "coverage_ratio": 0.9048,
+    "coverage_passed": true,
+    "uncovered_topics": {
+      "hallucination": {
+        "count": 1,
+        "queries": [
+          {
+            "id": "l21",
+            "query": "Why should accuracy rules give the model permission to say I'm not certain?",
+            "max_similarity": 0.2967,
+            "closest_golden": "Why does Chain of Thought ask the model to reason first and answer last?"
+          }
+        ]
+      },
+      "kubernetes_ops": {
+        "count": 1,
+        "queries": [
+          {
+            "id": "l33",
+            "query": "How do ConfigMaps inject thresholds into pods without rebuilding images?",
+            "max_similarity": 0.3739,
+            "closest_golden": "What is the difference between a Kubernetes Job, CronJob, ConfigMap thresholds, and ClusterIP vs NodePort Services in Minikube?"
+          }
+        ]
+      },
+      "ragops": {
+        "count": 1,
+        "queries": [
+          {
+            "id": "l27",
+            "query": "How do retrieval guardrails stop poisoned chunks?",
+            "max_similarity": 0.3742,
+            "closest_golden": "What roles do Input, Dialog, Retrieval, and Output guardrails play in RAGOps?"
+          }
+        ]
+      },
+      "sampling": {
+        "count": 1,
+        "queries": [
+          {
+            "id": "l23",
+            "query": "What happens to wrong tokens when top-k=2 is applied?",
+            "max_similarity": 0.3215,
+            "closest_golden": "How does top-p sampling adapt to confident versus open moments compared to top-k?"
+          }
+        ]
+      }
+    }
+  },
+  "trace_drift_summary": {
+    "dataset_version": "v1.3.0",
+    "total_kb_pages": 155,
+    "covered_pages_count": 16,
+    "kb_page_coverage_ratio": 0.1032,
+    "total_logged_queries": 6,
+    "mean_top_similarity": 0.5229,
+    "abstention_rate": 0.3333,
+    "low_confidence_rate": 0.3333,
+    "drift_status": "ALERT",
+    "alerts": [
+      "High abstention spike: abstention_rate=0.333 > 0.3",
+      "Knowledge gap alert: low_confidence_rate=0.333 > 0.25"
+    ],
+    "top_retrieved_pages": [
+      {
+        "page_key": "lec06_ai_eng:p10",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p9",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p125",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p73",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p42",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p110",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p114",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p113",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p109",
+        "hits": 1
+      },
+      {
+        "page_key": "lec06_ai_eng:p97",
+        "hits": 1
+      }
+    ]
+  }
+}

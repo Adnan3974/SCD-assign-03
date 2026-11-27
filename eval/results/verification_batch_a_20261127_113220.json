@@ -1,0 +1,137 @@
+{
+  "batch": "batch_a",
+  "timestamp": "2026-11-27T11:32:20.860835+00:00",
+  "dataset_version": "v1.1.0",
+  "counts": {
+    "files_scanned": 4,
+    "passed": 4,
+    "quarantined": 0,
+    "added": 4,
+    "updated": 0,
+    "unchanged": 0,
+    "deleted": 0,
+    "chunks_embedded": 238,
+    "total_active_chunks": 238,
+    "total_stored_chunks": 238
+  },
+  "superseded_versions": [],
+  "deleted_proofs": [],
+  "verification_results": [
+    {
+      "filename": "Lecture 6 AI Engineering.pptx.pdf",
+      "doc_id": "lec06_ai_eng",
+      "version": "1.0.0",
+      "date": "2026-10-01",
+      "content_sha256": "c6776ef9ba54d39fcea9e9b9b50a0fc5dd6106608f48dcbd1325acbafcff0df8",
+      "page_count": 148,
+      "char_count": 76261,
+      "status": "PASS",
+      "checks": {
+        "quality": {
+          "passed": true,
+          "reason": "Extraction is readable and well-formed."
+        },
+        "completeness": {
+          "passed": true,
+          "reason": "Text is complete and untruncated."
+        },
+        "recency": {
+          "passed": true,
+          "reason": "New document or newest known version."
+        },
+        "uniqueness": {
+          "passed": true,
+          "reason": "No exact or near-duplicate detected."
+        }
+      },
+      "quarantined_to": null
+    },
+    {
+      "filename": "scd_architecture_notes.md",
+      "doc_id": "scd_arch_notes",
+      "version": "1.0.0",
+      "date": "2026-10-05",
+      "content_sha256": "258230a90dec39b3edd9409144d01385c60132e5f8280d88fca36a821603db57",
+      "page_count": 1,
+      "char_count": 632,
+      "status": "PASS",
+      "checks": {
+        "quality": {
+          "passed": true,
+          "reason": "Extraction is readable and well-formed."
+        },
+        "completeness": {
+          "passed": true,
+          "reason": "Text is complete and untruncated."
+        },
+        "recency": {
+          "passed": true,
+          "reason": "New document or newest known version."
+        },
+        "uniqueness": {
+          "passed": true,
+          "reason": "No exact or near-duplicate detected."
+        }
+      },
+      "quarantined_to": null
+    },
+    {
+      "filename": "scd_prompts_context_notes.md",
+      "doc_id": "scd_prompts_notes",
+      "version": "1.0.0",
+      "date": "2026-10-12",
+      "content_sha256": "4d0f3d05f1cec88f7a14708308502df1e036726e14bef2224d453bf1973c3e09",
+      "page_count": 1,
+      "char_count": 580,
+      "status": "PASS",
+      "checks": {
+        "quality": {
+          "passed": true,
+          "reason": "Extraction is readable and well-formed."
+        },
+        "completeness": {
+          "passed": true,
+          "reason": "Text is complete and untruncated."
+        },
+        "recency": {
+          "passed": true,
+          "reason": "New document or newest known version."
+        },
+        "uniqueness": {
+          "passed": true,
+          "reason": "No exact or near-duplicate detected."
+        }
+      },
+      "quarantined_to": null
+    },
+    {
+      "filename": "scd_rag_caching_notes.md",
+      "doc_id": "scd_caching_notes",
+      "version": "1.0.0",
+      "date": "2026-10-19",
+      "content_sha256": "fccc876a8232ad8f9cfa5f6face12401e00f6df900f3cf5895409e0195284587",
+      "page_count": 1,
+      "char_count": 531,
+      "status": "PASS",
+      "checks": {
+        "quality": {
+          "passed": true,
+          "reason": "Extraction is readable and well-formed."
+        },
+        "completeness": {
+          "passed": true,
+          "reason": "Text is complete and untruncated."
+        },
+        "recency": {
+          "passed": true,
+          "reason": "New document or newest known version."
+        },
+        "uniqueness": {
+          "passed": true,
+          "reason": "No exact or near-duplicate detected."
+        }
+      },
+      "quarantined_to": null
+    }
+  ]
+}

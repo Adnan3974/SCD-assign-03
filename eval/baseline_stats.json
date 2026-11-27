@@ -1,0 +1,9 @@
+{
+  "baseline_version": "1.0.0",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "expected_mean_top_similarity": 0.55,
+  "min_acceptable_mean_similarity": 0.35,
+  "max_abstention_rate": 0.30,
+  "max_low_confidence_rate": 0.25,
+  "low_confidence_threshold": 0.35
+}

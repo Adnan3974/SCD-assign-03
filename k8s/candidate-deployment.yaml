@@ -1,0 +1,63 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: scd-rag-api-candidate
+  namespace: scd-rag
+  labels:
+    app: scd-rag-api-candidate
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: scd-rag-api-candidate
+  template:
+    metadata:
+      labels:
+        app: scd-rag-api-candidate
+    spec:
+      containers:
+        - name: api
+          image: scd-rag-assistant:2.0.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: scd-rag-config
+            - secretRef:
+                name: scd-rag-secret
+          env:
+            - name: COLLECTION_NAME
+              value: "scd_course_docs_candidate"
+            - name: COLLECTION_VERSION
+              value: "2.0.0"
+            - name: TOP_K
+              value: "6"
+            - name: PROMPT_TEMPLATE_VERSION
+              value: "v2"
+          volumeMounts:
+            - name: shared-storage
+              mountPath: /app/shared
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 15
+            periodSeconds: 20
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8000
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          resources:
+            requests:
+              cpu: "250m"
+              memory: "512Mi"
+            limits:
+              cpu: "1000m"
+              memory: "1536Mi"
+      volumes:
+        - name: shared-storage
+          persistentVolumeClaim:
+            claimName: scd-rag-shared

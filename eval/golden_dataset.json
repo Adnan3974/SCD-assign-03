@@ -1,0 +1,93 @@
+[
+  {
+    "id": "q01_architecture_layers",
+    "question": "What are the three layers in the SCD Assistant architecture and what is each layer's job?",
+    "expected_pages": [9, 10],
+    "expected_keywords": ["Chat UI", "FastAPI", "Ollama"],
+    "should_abstain": false
+  },
+  {
+    "id": "q02_why_backend",
+    "question": "Why should the browser not talk to the model directly instead of using a backend?",
+    "expected_pages": [11, 12],
+    "expected_keywords": ["Security", "API key", "Swappability", "Separation of concerns"],
+    "should_abstain": false
+  },
+  {
+    "id": "q03_system_vs_user_prompt",
+    "question": "How does a system prompt differ from a user prompt?",
+    "expected_pages": [23],
+    "expected_keywords": ["developers", "student", "system"],
+    "should_abstain": false
+  },
+  {
+    "id": "q04_stateless_llms",
+    "question": "Why do LLMs forget earlier turns in a conversation?",
+    "expected_pages": [35, 36, 37],
+    "expected_keywords": ["stateless", "memory"],
+    "should_abstain": false
+  },
+  {
+    "id": "q05_sliding_window",
+    "question": "How does the sliding window strategy trim conversation history?",
+    "expected_pages": [41, 44],
+    "expected_keywords": ["oldest", "system prompt", "MAX_TURNS"],
+    "should_abstain": false
+  },
+  {
+    "id": "q06_crowded_context",
+    "question": "What four things go wrong when the context window is crowded?",
+    "expected_pages": [52],
+    "expected_keywords": ["Overflow", "Dilution", "Slowness", "Poisoning"],
+    "should_abstain": false
+  },
+  {
+    "id": "q07_temperature_zero_myth",
+    "question": "Why does setting temperature to 0 not cure hallucination?",
+    "expected_pages": [72, 101],
+    "expected_keywords": ["randomness", "knowledge", "consistent"],
+    "should_abstain": false
+  },
+  {
+    "id": "q08_prompting_shots",
+    "question": "What is the difference between zero-shot, one-shot, and few-shot prompting?",
+    "expected_pages": [81, 82, 83],
+    "expected_keywords": ["zero", "example", "pattern"],
+    "should_abstain": false
+  },
+  {
+    "id": "q09_topk_vs_topp",
+    "question": "How does top-p sampling adapt compared to top-k sampling?",
+    "expected_pages": [107, 108, 109, 110],
+    "expected_keywords": ["probability", "fixed", "adapts"],
+    "should_abstain": false
+  },
+  {
+    "id": "q10_constrained_decoding",
+    "question": "How does constrained decoding enforce a Pydantic JSON schema?",
+    "expected_pages": [121, 122, 127],
+    "expected_keywords": ["schema", "tokens", "probability"],
+    "should_abstain": false
+  },
+  {
+    "id": "q11_semantic_cache_rules",
+    "question": "What kinds of questions or answers must never be served from the semantic cache?",
+    "expected_pages": [138],
+    "expected_keywords": ["Follow-ups", "Private", "out-of-scope", "Stale"],
+    "should_abstain": false
+  },
+  {
+    "id": "q12_oos_attendance",
+    "question": "What is the university attendance policy and minimum percentage required for exams?",
+    "expected_pages": [],
+    "expected_keywords": [],
+    "should_abstain": true
+  },
+  {
+    "id": "q13_oos_baking",
+    "question": "What oven temperature should I use to bake sourdough bread?",
+    "expected_pages": [],
+    "expected_keywords": [],
+    "should_abstain": true
+  }
+]

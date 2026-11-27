@@ -1,0 +1,101 @@
+{
+  "timestamp": "2026-11-27T11:36:42.686022+00:00",
+  "gate_passed": true,
+  "decision": "RELEASE",
+  "failures": [],
+  "thresholds": {
+    "max_recall_at_5_drop": 0.02,
+    "min_recall_at_5": 0.8,
+    "min_mrr": 0.65,
+    "min_ndcg_at_5": 0.7,
+    "min_faithfulness": 0.7,
+    "min_citation_validity": 0.9,
+    "min_abstention_correctness": 0.9,
+    "max_p95_latency_ms": 5000.0,
+    "min_embedding_gap": 0.3
+  },
+  "collection_name": "scd_course_docs",
+  "candidate_label": "good_candidate",
+  "comparison": {
+    "paraphrase_gap": {
+      "baseline": 0.3674,
+      "candidate": 0.3674,
+      "delta": 0.0
+    },
+    "embedding_ms_per_chunk": {
+      "baseline": 7.545,
+      "candidate": 9.512,
+      "delta": 1.967
+    },
+    "determinism_max_abs_diff": {
+      "baseline": 0.0,
+      "candidate": 0.0,
+      "delta": 0.0
+    },
+    "recall_at_3": {
+      "baseline": 0.9048,
+      "candidate": 0.9048,
+      "delta": 0.0
+    },
+    "recall_at_5": {
+      "baseline": 0.9524,
+      "candidate": 0.9524,
+      "delta": 0.0
+    },
+    "mrr": {
+      "baseline": 0.7635,
+      "candidate": 0.7635,
+      "delta": 0.0
+    },
+    "ndcg_at_5": {
+      "baseline": 0.7969,
+      "candidate": 0.7969,
+      "delta": 0.0
+    },
+    "noisy_recall_at_5": {
+      "baseline": 0.9048,
+      "candidate": 0.9048,
+      "delta": 0.0
+    },
+    "faithfulness": {
+      "baseline": 0.9181,
+      "candidate": 0.9191,
+      "delta": 0.001
+    },
+    "abstention_correctness": {
+      "baseline": 1.0,
+      "candidate": 1.0,
+      "delta": 0.0
+    },
+    "citation_validity": {
+      "baseline": 1.0,
+      "candidate": 1.0,
+      "delta": 0.0
+    },
+    "latency_p50_ms": {
+      "baseline": 32.23,
+      "candidate": 32.75,
+      "delta": 0.52
+    },
+    "latency_p95_ms": {
+      "baseline": 38.61,
+      "candidate": 38.27,
+      "delta": -0.34
+    }
+  },
+  "summary_table": {
+    "paraphrase_gap": 0.3674,
+    "embedding_ms_per_chunk": 9.512,
+    "determinism_max_abs_diff": 0.0,
+    "recall_at_3": 0.9048,
+    "recall_at_5": 0.9524,
+    "mrr": 0.7635,
+    "ndcg_at_5": 0.7969,
+    "noisy_recall_at_5": 0.9048,
+    "faithfulness": 0.9191,
+    "abstention_correctness": 1.0,
+    "citation_validity": 1.0,
+    "latency_p50_ms": 32.75,
+    "latency_p95_ms": 38.27
+  }
+}
